@@ -39,6 +39,12 @@ Les numéros D-13 à D-19 sont attribués dans ce fichier ; le journal de bord l
 | D-B2-01 à D-B2-05 | nov. 2026 | Backend Python + FastAPI ; frontend React ; CI GitHub Actions ; RGAA 4.1.2 (7 nov.) ; dépôts `picrawler-backend` et `picrawler-frontend` publics (7 nov.). |
 | — | 30 nov. 2026 | Commandes clavier principales Z, Q, S, D. |
 
+### 1.4 Décision du 17 novembre 2026
+
+| Id | Date | Décision | Motif | État |
+|---|---|---|---|---|
+| D-20 | 17 nov. 2026 | Barème de criticité des risques : probabilité × impact, chacun de 1 à 4 (valeurs en section 2.8). Conservé le 30 nov. pour le nouveau scénario. | Décidé avec le questionnaire de validation du 17 nov., avec la relecture des risques à chaque fin de lot ; motif exact non consigné au journal `[À VÉRIFIER]`. | En vigueur |
+
 ## 2. Valeurs de référence
 
 Chaque valeur est définie ici une seule fois.
@@ -89,3 +95,8 @@ Aucune valeur simulée n'est affichée. Les doubles (robot, IA) restent dans les
 - Client fictif.
 - Taux journalier : 300 € (17 nov. 2026).
 - Journée de travail : 7 h par jour-homme.
+
+### 2.8 Barème de criticité des risques
+
+- Probabilité : 1 à 4. Impact : 1 à 4. Criticité = probabilité × impact.
+- Niveaux : 1 à 3, 4 à 8, 9 à 16.
