@@ -7,6 +7,6 @@
 [submodule "picrawler-frontend"]
 	path = picrawler-frontend
 	url = https://github.com/GagaYaba/picrawler-frontend
-[submodule "picrawler-infra"]
-	path = picrawler-infra
-	url = https://github.com/GagaYaba/picrawler-infra
+[submodule "picrawler-ai"]
+	path = picrawler-ai
+	url = https://github.com/GagaYaba/picrawler-ai
