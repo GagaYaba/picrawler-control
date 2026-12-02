@@ -5,7 +5,7 @@ Version du 2 décembre 2026. Les critères sont ceux des grilles officielles d'�
 ## Lecture du tableau
 
 - **Statut** : `à faire` (aucun livrable), `en cours` (livrable commencé, non fusionné), `brouillon` (livrable fusionné avec des marqueurs [À …] ou des critères partiels), `prêt jury`.
-- **Critères atteints** : critères du livrable déclarés « couverts » dans son auto-contrôle grille, sur le total de la grille. Un critère couvert avec un marqueur [À …] ouvert est compté, mais le statut reste `brouillon`.
+- **Critères atteints** : critères du livrable déclarés « couverts » dans son auto-contrôle grille, sur le total de la grille. Un critère dont un marqueur [À …] reste ouvert compte comme « partiel », pas comme atteint.
 - **Preuve** : chemin du fichier présent sur `main`, sinon [À PRODUIRE].
 - **Règle de passage à `prêt jury`** : aucun marqueur [À …] non assumé (`grep -rn "\[À " docs/rncp`), aucune preuve dépendant d'un test sur le robot, de l'entretien simulé ou d'une mesure non faite, et, pour une compétence ★, relecture du livrable contre la grille par un relecteur qui ne l'a pas rédigé.
 - Aucune compétence n'est `prêt jury` à ce jour.
@@ -18,8 +18,8 @@ Version du 2 décembre 2026. Les critères sont ceux des grilles officielles d'�
 | Compétences en cours | 1 sur 34 : C1.1.2 |
 | Compétences à faire | 29 sur 34 |
 | Compétences prêt jury | 0 sur 34 |
-| Critères atteints | 27 sur 146 |
-| Éliminatoires avec un livrable | 1 sur 15 (C1.2.2, brouillon, 6 critères sur 8) |
+| Critères atteints | 20 sur 146 |
+| Éliminatoires avec un livrable | 1 sur 15 (C1.2.2, brouillon, 5 critères sur 8) |
 
 ## Suivi par compétence
 
@@ -29,10 +29,10 @@ Version du 2 décembre 2026. Les critères sont ceux des grilles officielles d'�
 |---|---|---|---|---|---|---|
 | C1.1.1 | ★ | Cartographie des parties prenantes | à faire | 0 sur 2 | [À PRODUIRE] | Aucune preuve : l'ancien document est perdu. |
 | C1.1.2 |  | Analyse de la demande, objectifs et enjeux par partie prenante | en cours | 0 sur 4 | [À PRODUIRE] | Guide d'entretien en PR 11, non fusionnée. Dépend de la candidate : entretien simulé sur le compagnon à mener. Le compte rendu du 18 nov. concerne l'ancien scénario. |
-| C1.2.1 |  | Cartographie opportunités et menaces | brouillon | 6 sur 7 | `docs/rncp/C1.2.1_swot.md` | Critère partiel : impact environnemental (consommations [À MESURER]). Compatibilité des licences GPL [À VÉRIFIER]. Dépend de la candidate : relevés de consommation. |
-| C1.2.2 | ★ | Démarche d'audit + diagnostic des infrastructures existantes | brouillon | 6 sur 8 | `docs/rncp/C1.2.2_audit-existant.md` | Partiels : contraintes financières (enveloppe [À DÉCIDER], TTC [À CONFIRMER]) et avis de faisabilité, qui attend la mesure de l'IA locale et de l'autonomie. Dépend de la candidate : ces deux mesures. |
-| C1.2.3 |  | Cartographie des risques + référentiel d'évaluation et de suivi des incidents + indicateurs de contrôle | brouillon | 9 sur 10 | `docs/rncp/C1.2.3_risk-register.md` | Partiel : indicateurs reliés aux sondes (peu de sondes codées). Cotations [À CONFIRMER], seuils [À DÉCIDER] ou [À MESURER], outil d'issue [À RÉALISER]. |
-| C1.3.1 |  | Méthodologie de veille + sources et outils | brouillon | 6 sur 7 | `docs/rncp/C1.3.1_watch-plan.md` | Partiel : impact environnemental des évolutions (chiffres [À MESURER]). Sources W-05 et W-06 [À RÉALISER], abonnements [À CONFIRMER]. |
+| C1.2.1 |  | Cartographie opportunités et menaces | brouillon | 5 sur 7 | `docs/rncp/C1.2.1_swot.md` | Critères partiels : impact environnemental (consommations [À MESURER]) et interactions avec d'autres projets (licences GPL [À VÉRIFIER]). Dépend de la candidate : relevés de consommation. |
+| C1.2.2 | ★ | Démarche d'audit + diagnostic des infrastructures existantes | brouillon | 5 sur 8 | `docs/rncp/C1.2.2_audit-existant.md` | Partiels : contraintes techniques (autonomie [À MESURER], bridage du Pi 4 [À VÉRIFIER]), contraintes financières (enveloppe [À DÉCIDER], TTC [À CONFIRMER]) et avis de faisabilité, qui attend la mesure de l'IA locale et de l'autonomie. Dépend de la candidate : ces deux mesures. |
+| C1.2.3 |  | Cartographie des risques + référentiel d'évaluation et de suivi des incidents + indicateurs de contrôle | brouillon | 6 sur 10 | `docs/rncp/C1.2.3_risk-register.md` | Critères partiels : priorisation (cotations [À CONFIRMER]), référentiel de suivi des incidents (outil d'issue [À RÉALISER]), indicateurs (seuils [À DÉCIDER] ou [À MESURER]) et indicateurs reliés aux sondes (peu de sondes codées). |
+| C1.3.1 |  | Méthodologie de veille + sources et outils | brouillon | 4 sur 7 | `docs/rncp/C1.3.1_watch-plan.md` | Critères partiels : synthèse des sources (W-05 et W-06 [À RÉALISER]), outils de veille (abonnements [À CONFIRMER]) et impact environnemental (chiffres [À MESURER]). |
 | C1.3.2 | ★ | Étude comparative des solutions + ressources matérielles nécessaires | à faire | 0 sur 7 | [À PRODUIRE] | Dépend de la candidate : mesures réelles de l'IA locale (latence, mémoire GPU, CPU, qualité). Fournisseur de secours retenu : voir docs/decisions.md (D-14). |
 | C1.4.1 | ★ | Diagramme de fonctionnalités ou cahier des charges fonctionnel + charge de travail | à faire | 0 sur 5 | [À PRODUIRE] | Aucune preuve. |
 | C1.4.2 |  | Estimation des coûts + budget prévisionnel | à faire | 0 sur 3 | [À PRODUIRE] | Aucune preuve. Dépense matérielle : TTC [À CONFIRMER]. |
