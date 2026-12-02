@@ -1,0 +1,91 @@
+# Décisions et valeurs de référence
+
+Dernière mise à jour : 2 décembre 2026. Ce fichier est la source des décisions datées et des valeurs chiffrées du projet. Les autres documents citent ces valeurs sans les redéfinir. En cas de différence, ce fichier l'emporte.
+
+Marqueurs : `[À MESURER]`, `[À VÉRIFIER]`, `[À DÉCIDER]` signalent une valeur non établie. Aucune valeur n'est inventée.
+
+## 1. Décisions
+
+### 1.1 Décisions du 30 novembre 2026 (réorientation)
+
+| Id | Date | Décision | Motif | État |
+|---|---|---|---|---|
+| D-09 | 30 nov. 2026 | Nouveau scénario : compagnon du quotidien à domicile avec IA. Une application permet de le surveiller, de le réparer et de le gérer. L'IA est une fonctionnalité, pas le projet entier. Remplace D-01. | Orientation validée par la candidate le 30 nov. (11 h 41) pour un produit plus réaliste à démontrer qu'une téléprésence entre deux villes. | En vigueur |
+| D-10 | 30 nov. 2026 | IA hybride : locale par défaut, API en ligne à coût plafonné et justifié en secours. Les mouvements appris en simulation sont exclus. | Données gardées au domicile et coût nul par défaut ; l'API ne sert que si le PC est indisponible. L'apprentissage en simulation dépasse le périmètre. | En vigueur |
+| D-11 | 30 nov. 2026 | Robot et poste de calcul au même endroit ; démonstration à Ynov avec les deux sur place ; accès à distance secondaire. Remplace D-08. | La téléprésence à distance est abandonnée avec D-09 ; le calcul de l'IA se fait sur le PC, près du robot. | En vigueur |
+| D-12 | 30 nov. 2026 | La cliente (fictive) reste commanditaire et future utilisatrice ; l'entretien est à mettre à jour avec le nouveau scénario. | Continuité du travail déjà fait avec la cliente ; le scénario a changé, pas l'acteur. | En vigueur |
+
+### 1.2 Décisions du 2 décembre 2026
+
+Les numéros D-13 à D-19 sont attribués dans ce fichier ; le journal de bord les consigne sans numéro `[À VÉRIFIER]`.
+
+| Id | Date | Décision | Motif | État |
+|---|---|---|---|---|
+| D-13 | 2 déc. 2026 | Jumeau 3D conservé avec trois rôles (voir section 2.1). | Garder l'atout visuel du modèle 3D sans jamais afficher de valeur simulée. | En vigueur |
+| D-14 | 2 déc. 2026 | API de secours : Scaleway retenu, fournisseur unique, désactivée par défaut, avec plafond appliqué par le logiciel (voir section 2.2). | Aucun des trois fournisseurs lus ne propose d'arrêt automatique de la facturation : la limite doit être imposée par PeeWee, avec une alerte de facturation chez le fournisseur en contrôle croisé. | En vigueur |
+| D-15 | 2 déc. 2026 | L'IA ne déclenche que des émotions (postures sur place). Les déplacements viennent de l'application seulement. | Sécurité : l'IA ne pilote jamais les servos ; le code choisit la posture dans une liste blanche. | En vigueur |
+| D-16 | 2 déc. 2026 | Écoute par mot d'éveil traité en local, avec un bouton de secours ; aucune conservation audio ou vidéo ; silence de 22 h à 7 h. | Minimisation des données (RGPD) : des proches et des visiteurs sont entendus sans être utilisateurs. | En vigueur |
+| D-17 | 2 déc. 2026 | Tout reste en local ; aucun hébergement externe ; seule sortie : l'API de secours. | Données au domicile ; réduction du coût et de la surface d'attaque. | En vigueur |
+| D-18 | 2 déc. 2026 | Licence SunFounder du STEP et du `.glb` : vérifiée par la candidate ; aucun nouveau commit du STEP en attendant. | Le dépôt `picrawler-frontend` est public et la licence n'a pas été vérifiée `[À VÉRIFIER]`. | En vigueur |
+| D-19 | 2 déc. 2026 | Seuils d'alerte : valeurs provisoires du journal conservées, seuil batterie à fixer par mesure (voir section 2.6). | L'extinction du 30 nov. contredit le seuil provisoire de 7,2 V. | En vigueur, valeurs provisoires |
+
+### 1.3 Décisions antérieures maintenues
+
+| Id | Date | Décision |
+|---|---|---|
+| D-02 | 5 nov. 2026 | La cliente est la commanditaire. |
+| D-04 | 5 nov. 2026 | La cliente n'est pas nommée à l'oral ni dans les supports. |
+| D-07 | 5 nov. 2026 | Gratuit par défaut ; API payante seulement à coût plafonné et justifié (assouplie le 30 nov.). |
+| D-B2-01 à D-B2-05 | nov. 2026 | Backend Python + FastAPI ; frontend React ; CI GitHub Actions ; RGAA 4.1.2 (7 nov.) ; dépôts `picrawler-backend` et `picrawler-frontend` publics (7 nov.). |
+| — | 30 nov. 2026 | Commandes clavier principales Z, Q, S, D. |
+
+## 2. Valeurs de référence
+
+Chaque valeur est définie ici une seule fois.
+
+### 2.1 Jumeau 3D
+
+Trois rôles :
+1. État réel : posture et angles reçus du robot ; « — » si la valeur est absente ; modèle grisé si le robot est injoignable.
+2. Aide à la réparation : servo ou patte en défaut surlignée, ports du Robot HAT par patte.
+3. Aperçu d'un mouvement de la liste blanche avant envoi, étiqueté « Aperçu ».
+
+Aucune valeur simulée n'est affichée. Les doubles (robot, IA) restent dans les tests.
+
+### 2.2 API de secours
+
+- Fournisseur : Scaleway (retenu le 2 déc. 2026), seul fournisseur.
+- État par défaut : désactivée.
+- Plafond : 5 € par mois, plafond appliqué par le logiciel.
+- Blocage : à 4 € par PeeWee.
+- Alerte de facturation configurée chez le fournisseur.
+- Aucun compte ni clé n'existe. La candidate lit le contrat de traitement des données avant toute création de compte.
+
+### 2.3 Rôle de l'IA et émotions
+
+- L'IA renvoie {texte, émotion} et ne commande jamais un déplacement.
+- Liste fermée proposée de 6 émotions : neutre, content, triste, surpris, curieux, endormi `[À DÉCIDER]` jusqu'à la vérification des actions réelles de `picrawler`. Le code actuel ne contient que `stand`, `sit`, `walk` et `turn`.
+
+### 2.4 Écoute et données
+
+- Mot d'éveil traité en local ; bouton en secours.
+- Aucune conservation audio ou vidéo.
+- Silence de 22 h à 7 h.
+
+### 2.5 Licence et hébergement
+
+- Licence SunFounder (STEP, `.glb`) : vérifiée par la candidate ; aucun nouveau commit du STEP.
+- Tout en local ; seule sortie : l'API de secours.
+
+### 2.6 Seuils d'alerte
+
+- Batterie : 7,2 V, provisoire (journal de bord, 16 nov. 2026). Le robot s'est éteint le 30 nov. 2026 après des relevés de 7,40 V puis 7,48 V (mesure indicative) : une alerte à 7,2 V n'aurait rien prévenu. Seuil `[À MESURER]` par une mesure d'autonomie.
+- Température : 65 °C, provisoire (journal de bord, 16 nov. 2026).
+- Seuil de bridage thermique du Raspberry Pi 4 : `[À VÉRIFIER]` dans la documentation officielle.
+
+### 2.7 Cadre du projet
+
+- Projet mené seule par la candidate ; aucune équipe.
+- Client fictif.
+- Taux journalier : 300 € (17 nov. 2026).
+- Journée de travail : 7 h par jour-homme.
