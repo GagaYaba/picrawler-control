@@ -54,6 +54,12 @@ Tant qu'une ligne est « Proposée », les livrables qui la citent la signalent 
 | D-26 | 4 déc. 2026 | Méthode de gestion de projet : Kanban avec jalons mensuels et limite de deux cartes en cours. Outils : tableau GitHub Projects, rétroplanning, `docs/rncp/suivi.md`. | Projet mené seule, périmètre qui a déjà changé (D-09) et mesures encore à faire : Scrum suppose une équipe et des itérations fixes, le cycle en V un périmètre figé. | Proposée |
 | D-27 | 4 déc. 2026 | Indicateurs de pilotage et seuils d'alerte (section 2.10). | Rendre les écarts de délai, de charge, de coût et de risque mesurables, avec un seuil qui déclenche un arbitrage. Les seuils de charge reprennent les niveaux d'aléas du budget `[À DÉCIDER]`. | Proposée |
 
+### 1.5 Décision du 4 décembre 2026 (entretien simulé sur le compagnon)
+
+| Id | Date | Décision | Motif | État |
+|---|---|---|---|---|
+| D-29 | 4 déc. 2026 | Définition de « bouger » : un déplacement est une commande `walk` ou `turn` ; une posture sur place n'en est pas un ; un déplacement n'a lieu que sur commande explicite d'un utilisateur authentifié. Cibles de réactivité et d'immobilité en section 2.11. | La cliente fictive exige que le robot ne bouge que sur sa demande et qu'il soit réactif (questionnaire du 4 déc. 2026, Q8 et commentaire libre) : sans définition ni cible, ces exigences ne se vérifient pas. | Proposée [À CONFIRMER] |
+
 ## 2. Valeurs de référence
 
 Chaque valeur est définie ici une seule fois.
@@ -137,3 +143,11 @@ Valeurs proposées (D-26, D-27), à confirmer.
 - Jours travaillés par semaine : orange sous 3 jours, rouge sous 3 jours deux semaines de suite.
 - Coût de l'API de secours : orange au blocage de 4 €, rouge au plafond de 5 € (section 2.2).
 - Deux indicateurs orange sur le même lot comptent comme un rouge.
+
+### 2.11 Cibles de réactivité et d'immobilité
+
+Valeurs proposées (D-29), à confirmer. Aucune n'est mesurée `[À MESURER]` et aucune ne repose sur une source externe.
+
+- Latence de bout en bout (fin de la phrase prononcée, début de la réponse vocale), chemin local : 3 secondes au plus en médiane, 6 secondes au plus au pire cas, sur un jeu de phrases fixes.
+- Accusé de réception après le mot d'éveil (voyant ou posture) : 1 seconde au plus.
+- Immobilité pendant une posture sur place : déplacement du centre du robot de 2 cm au plus, relevé au sol.
