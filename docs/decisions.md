@@ -51,8 +51,8 @@ Les numéros D-13 à D-19 sont attribués dans ce fichier ; le journal de bord l
 
 | Id | Date | Décision | Motif | État |
 |---|---|---|---|---|
-| D-23 | 4 déc. 2026 | Méthode de gestion de projet : Kanban avec jalons mensuels et limite de deux cartes en cours. Outils : tableau GitHub Projects, rétroplanning, `docs/rncp/suivi.md`. | Projet mené seule, périmètre qui a déjà changé (D-09) et mesures encore à faire : Scrum suppose une équipe et des itérations fixes, le cycle en V un périmètre figé. | Proposée |
-| D-24 | 4 déc. 2026 | Indicateurs de pilotage et seuils d'alerte (section 2.10). | Rendre les écarts de délai, de charge, de coût et de risque mesurables, avec un seuil qui déclenche un arbitrage. Les seuils de charge reprennent les niveaux d'aléas du budget `[À DÉCIDER]`. | Proposée |
+| D-26 | 4 déc. 2026 | Méthode de gestion de projet : Kanban avec jalons mensuels et limite de deux cartes en cours. Outils : tableau GitHub Projects, rétroplanning, `docs/rncp/suivi.md`. | Projet mené seule, périmètre qui a déjà changé (D-09) et mesures encore à faire : Scrum suppose une équipe et des itérations fixes, le cycle en V un périmètre figé. | Proposée |
+| D-27 | 4 déc. 2026 | Indicateurs de pilotage et seuils d'alerte (section 2.10). | Rendre les écarts de délai, de charge, de coût et de risque mesurables, avec un seuil qui déclenche un arbitrage. Les seuils de charge reprennent les niveaux d'aléas du budget `[À DÉCIDER]`. | Proposée |
 
 ## 2. Valeurs de référence
 
@@ -112,7 +112,7 @@ Aucune valeur simulée n'est affichée. Les doubles (robot, IA) restent dans les
 
 ### 2.10 Pilotage du projet
 
-Valeurs proposées (D-23, D-24), à confirmer.
+Valeurs proposées (D-26, D-27), à confirmer.
 
 - Méthode : Kanban, limite de 2 cartes en cours, revue hebdomadaire, revue à chaque jalon.
 - Écart de jalon : orange au-delà de 1 semaine, rouge au-delà de 2 semaines.
