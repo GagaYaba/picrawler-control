@@ -1,6 +1,6 @@
 # Décisions et valeurs de référence
 
-Dernière mise à jour : 2 décembre 2026. Ce fichier est la source des décisions datées et des valeurs chiffrées du projet. Les autres documents citent ces valeurs sans les redéfinir. En cas de différence, ce fichier l'emporte.
+Dernière mise à jour : 4 décembre 2026. Ce fichier est la source des décisions datées et des valeurs chiffrées du projet. Les autres documents citent ces valeurs sans les redéfinir. En cas de différence, ce fichier l'emporte.
 
 Marqueurs : `[À MESURER]`, `[À VÉRIFIER]`, `[À DÉCIDER]` signalent une valeur non établie. Aucune valeur n'est inventée.
 
@@ -44,6 +44,15 @@ Les numéros D-13 à D-19 sont attribués dans ce fichier ; le journal de bord l
 | Id | Date | Décision | Motif | État |
 |---|---|---|---|---|
 | D-20 | 17 nov. 2026 | Barème de criticité des risques : probabilité × impact, chacun de 1 à 4 (valeurs en section 2.8). Conservé le 30 nov. pour le nouveau scénario. | Décidé avec le questionnaire de validation du 17 nov., avec la relecture des risques à chaque fin de lot ; motif exact non consigné au journal `[À VÉRIFIER]`. | En vigueur |
+
+### 1.6 Décisions proposées le 4 décembre 2026 (pilotage)
+
+À confirmer par la candidate : tant qu'une ligne est « Proposée », les livrables qui la citent la signalent `[À CONFIRMER]`.
+
+| Id | Date | Décision | Motif | État |
+|---|---|---|---|---|
+| D-23 | 4 déc. 2026 | Méthode de gestion de projet : Kanban avec jalons mensuels et limite de deux cartes en cours. Outils : tableau GitHub Projects, rétroplanning, `docs/rncp/suivi.md`. | Projet mené seule, périmètre qui a déjà changé (D-09) et mesures encore à faire : Scrum suppose une équipe et des itérations fixes, le cycle en V un périmètre figé. | Proposée |
+| D-24 | 4 déc. 2026 | Indicateurs de pilotage et seuils d'alerte (section 2.10). | Rendre les écarts de délai, de charge, de coût et de risque mesurables, avec un seuil qui déclenche un arbitrage. Les seuils de charge reprennent les niveaux d'aléas du budget `[À DÉCIDER]`. | Proposée |
 
 ## 2. Valeurs de référence
 
@@ -100,3 +109,14 @@ Aucune valeur simulée n'est affichée. Les doubles (robot, IA) restent dans les
 
 - Probabilité : 1 à 4. Impact : 1 à 4. Criticité = probabilité × impact.
 - Niveaux : 1 à 3, 4 à 8, 9 à 16.
+
+### 2.10 Pilotage du projet
+
+Valeurs proposées (D-23, D-24), à confirmer.
+
+- Méthode : Kanban, limite de 2 cartes en cours, revue hebdomadaire, revue à chaque jalon.
+- Écart de jalon : orange au-delà de 1 semaine, rouge au-delà de 2 semaines.
+- Écart de charge d'un lot : orange au-delà de 10 %, rouge au-delà de 20 %.
+- Jours travaillés par semaine : orange sous 3 jours, rouge sous 3 jours deux semaines de suite.
+- Coût de l'API de secours : orange au blocage de 4 €, rouge au plafond de 5 € (section 2.2).
+- Deux indicateurs orange sur le même lot comptent comme un rouge.
