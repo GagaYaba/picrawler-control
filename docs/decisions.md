@@ -34,7 +34,7 @@ Les numéros D-13 à D-19 sont attribués dans ce fichier ; le journal de bord l
 | Id | Date | Décision | Motif | État |
 |---|---|---|---|---|
 | D-21 | 4 déc. 2026 | Dépense matérielle réelle confirmée : 241,38 € TTC (section 2.9). Le micro USB de réemploi et le PC de la candidate sont du matériel existant, non valorisé. Les factures sont à joindre. | Base du coût réellement dépensé du budget prévisionnel. | En vigueur |
-| D-22 | 4 déc. 2026 | Budget prévisionnel chiffré en deux variantes (Must seuls ; Must et Should). Le coût réellement dépensé et le coût valorisé (jours-homme × taux) sont distingués. Les coûts récurrents et les aléas sont présentés à part. L'enveloppe du client n'est pas fixée. | Permettre à la candidate de choisir l'enveloppe avec les écarts visibles. | En vigueur ; enveloppe `[À DÉCIDER]` |
+| D-22 | 4 déc. 2026 | Budget prévisionnel chiffré en deux variantes (Must seuls ; Must et Should). Le coût réellement dépensé et le coût valorisé (jours-homme × taux) sont distingués. Les coûts récurrents et les aléas sont présentés à part. L'enveloppe du client n'est pas fixée. | Permettre à la candidate de choisir l'enveloppe avec les écarts visibles. | Proposée `[À CONFIRMER]` ; enveloppe `[À DÉCIDER]` |
 
 ### 1.3 Décisions antérieures maintenues
 
@@ -122,5 +122,5 @@ Dépense matérielle réelle (D-21), TTC, factures `[PREUVE À JOINDRE : facture
 | **Total** | **241,38 €** |
 
 - Matériel existant, non valorisé : micro USB de réemploi, PC de la candidate.
-- Coûts récurrents : API de secours 5 € par mois au plus, blocage à 4 € (section 2.2) ; électricité du PC `[À MESURER]`.
+- Coûts récurrents : API de secours : plafond de 5 € par mois appliqué par le logiciel, blocage à 4 € (section 2.2), sans garantie du fournisseur ; électricité du PC `[À MESURER]`.
 - Enveloppe du client : `[À DÉCIDER]`.
