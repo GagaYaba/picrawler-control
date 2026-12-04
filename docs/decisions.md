@@ -1,6 +1,6 @@
 # Décisions et valeurs de référence
 
-Dernière mise à jour : 2 décembre 2026. Ce fichier est la source des décisions datées et des valeurs chiffrées du projet. Les autres documents citent ces valeurs sans les redéfinir. En cas de différence, ce fichier l'emporte.
+Dernière mise à jour : 4 décembre 2026. Ce fichier est la source des décisions datées et des valeurs chiffrées du projet. Les autres documents citent ces valeurs sans les redéfinir. En cas de différence, ce fichier l'emporte.
 
 Marqueurs : `[À MESURER]`, `[À VÉRIFIER]`, `[À DÉCIDER]` signalent une valeur non établie. Aucune valeur n'est inventée.
 
@@ -31,19 +31,28 @@ Les numéros D-13 à D-19 sont attribués dans ce fichier ; le journal de bord l
 
 ### 1.3 Décisions antérieures maintenues
 
-| Id | Date | Décision |
-|---|---|---|
-| D-02 | 5 nov. 2026 | La cliente est la commanditaire. |
-| D-04 | 5 nov. 2026 | La cliente n'est pas nommée à l'oral ni dans les supports. |
-| D-07 | 5 nov. 2026 | Gratuit par défaut ; API payante seulement à coût plafonné et justifié (assouplie le 30 nov.). |
-| D-B2-01 à D-B2-05 | nov. 2026 | Backend Python + FastAPI ; frontend React ; CI GitHub Actions ; RGAA 4.1.2 (7 nov.) ; dépôts `picrawler-backend` et `picrawler-frontend` publics (7 nov.). |
-| — | 30 nov. 2026 | Commandes clavier principales Z, Q, S, D. |
+| Id | Date | Décision | Motif | État |
+|---|---|---|---|---|
+| D-02 | 5 nov. 2026 | La cliente est la commanditaire. | — | — |
+| D-04 | 5 nov. 2026 | La cliente n'est pas nommée à l'oral ni dans les supports. | — | — |
+| D-07 | 5 nov. 2026 | Gratuit par défaut ; API payante seulement à coût plafonné et justifié (assouplie le 30 nov.). | — | — |
+| D-B2-01 à D-B2-05 | nov. 2026 | Backend Python + FastAPI ; frontend React ; CI GitHub Actions ; RGAA 4.1.2 (7 nov.) ; dépôts `picrawler-backend` et `picrawler-frontend` publics (7 nov.). | — | — |
+| D-20 | 17 nov. 2026 | Barème de criticité des risques : probabilité × impact, chacun de 1 à 4 (valeurs en section 2.8). Conservé le 30 nov. pour le nouveau scénario. | Décidé avec le questionnaire de validation du 17 nov., avec la relecture des risques à chaque fin de lot ; motif exact non consigné au journal `[À VÉRIFIER]`. | En vigueur |
+| — | 30 nov. 2026 | Commandes clavier principales Z, Q, S, D. | — | — |
 
-### 1.4 Décision du 17 novembre 2026
+### 1.4 Décisions du 4 décembre 2026
+
+Tant qu'une ligne est « Proposée », les livrables qui la citent la signalent `[À CONFIRMER]`. D-25 reste à confirmer par la candidate.
 
 | Id | Date | Décision | Motif | État |
 |---|---|---|---|---|
-| D-20 | 17 nov. 2026 | Barème de criticité des risques : probabilité × impact, chacun de 1 à 4 (valeurs en section 2.8). Conservé le 30 nov. pour le nouveau scénario. | Décidé avec le questionnaire de validation du 17 nov., avec la relecture des risques à chaque fin de lot ; motif exact non consigné au journal `[À VÉRIFIER]`. | En vigueur |
+| D-21 | 4 déc. 2026 | Dépense matérielle réelle confirmée : 241,38 € TTC (section 2.9). Le micro USB de réemploi et le PC de la candidate sont du matériel existant, non valorisé. Les factures sont à joindre. | Base du coût réellement dépensé du budget prévisionnel. | En vigueur |
+| D-22 | 4 déc. 2026 | Budget prévisionnel chiffré en deux variantes (Must seuls ; Must et Should). Le coût réellement dépensé et le coût valorisé (jours-homme × taux) sont distingués. Les coûts récurrents et les aléas sont présentés à part. Enveloppe retenue le 4 déc. 2026 : variante B, aléas de 20 %, soit 41 281,38 € TTC valorisé, avec engagement ferme sur les Must (36 241,38 €) et Should conditionnels à l'avancement des Must. Le taux d'aléas de 20 % est une hypothèse. | Permettre à la candidate de choisir l'enveloppe avec les écarts visibles. | En vigueur |
+| D-23 | 4 déc. 2026 | L'entretien simulé du 18 nov. 2026 (téléprésence) est archivé. Ses réponses servent d'hypothèses de départ, reconfirmées ou retirées après l'entretien simulé sur le compagnon. Les données techniques du logement restent valables. | Le scénario a changé (D-09, D-11) : les réponses de l'ancien entretien ne peuvent pas être présentées comme des besoins établis pour le compagnon. | Proposée [À CONFIRMER] |
+| D-24 | 4 déc. 2026 | Référentiels de sécurité : OWASP Top 10:2025 pour l'application ; OWASP Top 10 pour les applications à modèle de langage, édition 2026. | Éditions les plus récentes publiées sur les sites de l'OWASP, consultées le 4 déc. 2026. Le statut final de l'édition 2026 n'est pas indiqué sur sa page `[À VÉRIFIER]`. | En vigueur |
+| D-25 | 4 déc. 2026 | Protection des données : les principes du RGPD sont appliqués dès la conception, même si l'exclusion des usages domestiques (article 2, paragraphe 2, point c) pouvait s'appliquer. | Des proches et des visiteurs sont entendus et filmés sans être utilisateurs ; PeeWee est conçu comme un produit livré à un client. Applicabilité exacte `[À VÉRIFIER]`. | Proposée |
+| D-26 | 4 déc. 2026 | Méthode de gestion de projet : Kanban avec jalons mensuels et limite de deux cartes en cours. Outils : tableau GitHub Projects, rétroplanning, `docs/rncp/suivi.md`. | Projet mené seule, périmètre qui a déjà changé (D-09) et mesures encore à faire : Scrum suppose une équipe et des itérations fixes, le cycle en V un périmètre figé. | Proposée |
+| D-27 | 4 déc. 2026 | Indicateurs de pilotage et seuils d'alerte (section 2.10). | Rendre les écarts de délai, de charge, de coût et de risque mesurables, avec un seuil qui déclenche un arbitrage. Les seuils de charge reprennent les niveaux d'aléas du budget `[À DÉCIDER]`. | Proposée |
 
 ## 2. Valeurs de référence
 
@@ -95,8 +104,36 @@ Aucune valeur simulée n'est affichée. Les doubles (robot, IA) restent dans les
 - Client fictif.
 - Taux journalier : 300 € (17 nov. 2026).
 - Journée de travail : 7 h par jour-homme.
+- Rythme de travail : 3 à 4 jours par semaine (questionnaire du 17 nov. 2026).
 
 ### 2.8 Barème de criticité des risques
 
 - Probabilité : 1 à 4. Impact : 1 à 4. Criticité = probabilité × impact.
 - Niveaux : 1 à 3, 4 à 8, 9 à 16.
+
+### 2.9 Dépense matérielle et coûts récurrents
+
+Dépense matérielle réelle (D-21), TTC, factures `[PREUVE À JOINDRE : factures]` :
+
+| Poste | Montant |
+|---|---|
+| Kit robot SunFounder PiCrawler | 129,99 € |
+| Raspberry Pi 4 | 79,99 € |
+| Kit de tournevis | 7,50 € |
+| Carte microSD 64 Go | 23,90 € |
+| **Total** | **241,38 €** |
+
+- Matériel existant, non valorisé : micro USB de réemploi, PC de la candidate.
+- Coûts récurrents : API de secours : plafond de 5 € par mois appliqué par le logiciel, blocage à 4 € (section 2.2), sans garantie du fournisseur ; électricité du PC `[À MESURER]`.
+- Enveloppe du client (D-22) : 41 281,38 € TTC valorisé (variante B, aléas de 20 %) ; engagement ferme sur les Must : 36 241,38 €.
+
+### 2.10 Pilotage du projet
+
+Valeurs proposées (D-26, D-27), à confirmer.
+
+- Méthode : Kanban, limite de 2 cartes en cours, revue hebdomadaire, revue à chaque jalon.
+- Écart de jalon : orange au-delà de 1 semaine, rouge au-delà de 2 semaines.
+- Écart de charge d'un lot : orange au-delà de 10 %, rouge au-delà de 20 %.
+- Jours travaillés par semaine : orange sous 3 jours, rouge sous 3 jours deux semaines de suite.
+- Coût de l'API de secours : orange au blocage de 4 €, rouge au plafond de 5 € (section 2.2).
+- Deux indicateurs orange sur le même lot comptent comme un rouge.
