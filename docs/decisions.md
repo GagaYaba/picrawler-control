@@ -49,7 +49,7 @@ Les numéros D-13 à D-19 sont attribués dans ce fichier ; le journal de bord l
 
 | Id | Date | Décision | Motif | État |
 |---|---|---|---|---|
-| D-23 | 4 déc. 2026 | L'entretien simulé du 18 nov. 2026 (téléprésence) est archivé. Ses réponses servent d'hypothèses de départ, reconfirmées ou retirées après l'entretien simulé sur le compagnon. Les données techniques du logement restent valables. | Le scénario a changé (D-09, D-11) : les réponses de l'ancien entretien ne peuvent pas être présentées comme des besoins établis pour le compagnon. | Proposée [À CONFIRMER] |
+| D-25 | 4 déc. 2026 | L'entretien simulé du 18 nov. 2026 (téléprésence) est archivé. Ses réponses servent d'hypothèses de départ, reconfirmées ou retirées après l'entretien simulé sur le compagnon. Les données techniques du logement restent valables. | Le scénario a changé (D-09, D-11) : les réponses de l'ancien entretien ne peuvent pas être présentées comme des besoins établis pour le compagnon. | Proposée [À CONFIRMER] |
 
 ## 2. Valeurs de référence
 
