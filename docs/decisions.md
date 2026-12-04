@@ -47,7 +47,7 @@ Tant qu'une ligne est « Proposée », les livrables qui la citent la signalent 
 | Id | Date | Décision | Motif | État |
 |---|---|---|---|---|
 | D-21 | 4 déc. 2026 | Dépense matérielle réelle confirmée : 241,38 € TTC (section 2.9). Le micro USB de réemploi et le PC de la candidate sont du matériel existant, non valorisé. Les factures sont à joindre. | Base du coût réellement dépensé du budget prévisionnel. | En vigueur |
-| D-22 | 4 déc. 2026 | Budget prévisionnel chiffré en deux variantes (Must seuls ; Must et Should). Le coût réellement dépensé et le coût valorisé (jours-homme × taux) sont distingués. Les coûts récurrents et les aléas sont présentés à part. L'enveloppe du client n'est pas fixée. | Permettre à la candidate de choisir l'enveloppe avec les écarts visibles. | Proposée `[À CONFIRMER]` ; enveloppe `[À DÉCIDER]` |
+| D-22 | 4 déc. 2026 | Budget prévisionnel chiffré en deux variantes (Must seuls ; Must et Should). Le coût réellement dépensé et le coût valorisé (jours-homme × taux) sont distingués. Les coûts récurrents et les aléas sont présentés à part. Enveloppe retenue le 4 déc. 2026 : variante B, aléas de 20 %, soit 41 281,38 € TTC valorisé, avec engagement ferme sur les Must (36 241,38 €) et Should conditionnels à l'avancement des Must. Le taux d'aléas de 20 % est une hypothèse. | Permettre à la candidate de choisir l'enveloppe avec les écarts visibles. | En vigueur |
 | D-23 | 4 déc. 2026 | L'entretien simulé du 18 nov. 2026 (téléprésence) est archivé. Ses réponses servent d'hypothèses de départ, reconfirmées ou retirées après l'entretien simulé sur le compagnon. Les données techniques du logement restent valables. | Le scénario a changé (D-09, D-11) : les réponses de l'ancien entretien ne peuvent pas être présentées comme des besoins établis pour le compagnon. | Proposée [À CONFIRMER] |
 | D-24 | 4 déc. 2026 | Référentiels de sécurité : OWASP Top 10:2025 pour l'application ; OWASP Top 10 pour les applications à modèle de langage, édition 2026. | Éditions les plus récentes publiées sur les sites de l'OWASP, consultées le 4 déc. 2026. Le statut final de l'édition 2026 n'est pas indiqué sur sa page `[À VÉRIFIER]`. | En vigueur |
 | D-25 | 4 déc. 2026 | Protection des données : les principes du RGPD sont appliqués dès la conception, même si l'exclusion des usages domestiques (article 2, paragraphe 2, point c) pouvait s'appliquer. | Des proches et des visiteurs sont entendus et filmés sans être utilisateurs ; PeeWee est conçu comme un produit livré à un client. Applicabilité exacte `[À VÉRIFIER]`. | Proposée |
@@ -125,7 +125,7 @@ Dépense matérielle réelle (D-21), TTC, factures `[PREUVE À JOINDRE : facture
 
 - Matériel existant, non valorisé : micro USB de réemploi, PC de la candidate.
 - Coûts récurrents : API de secours : plafond de 5 € par mois appliqué par le logiciel, blocage à 4 € (section 2.2), sans garantie du fournisseur ; électricité du PC `[À MESURER]`.
-- Enveloppe du client : `[À DÉCIDER]`.
+- Enveloppe du client (D-22) : 41 281,38 € TTC valorisé (variante B, aléas de 20 %) ; engagement ferme sur les Must : 36 241,38 €.
 
 ### 2.10 Pilotage du projet
 
