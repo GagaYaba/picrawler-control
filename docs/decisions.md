@@ -61,6 +61,15 @@ D-25 reste à confirmer par la candidate : tant qu'une ligne est « Proposée »
 | D-24 | 4 déc. 2026 | Référentiels de sécurité : OWASP Top 10:2025 pour l'application ; OWASP Top 10 pour les applications à modèle de langage, édition 2026. | Éditions les plus récentes publiées sur les sites de l'OWASP, consultées le 4 déc. 2026. Le statut final de l'édition 2026 n'est pas indiqué sur sa page `[À VÉRIFIER]`. | En vigueur |
 | D-25 | 4 déc. 2026 | Protection des données : les principes du RGPD sont appliqués dès la conception, même si l'exclusion des usages domestiques (article 2, paragraphe 2, point c) pouvait s'appliquer. | Des proches et des visiteurs sont entendus et filmés sans être utilisateurs ; PeeWee est conçu comme un produit livré à un client. Applicabilité exacte `[À VÉRIFIER]`. | Proposée |
 
+### 1.6 Décisions proposées le 4 décembre 2026 (pilotage)
+
+À confirmer par la candidate : tant qu'une ligne est « Proposée », les livrables qui la citent la signalent `[À CONFIRMER]`.
+
+| Id | Date | Décision | Motif | État |
+|---|---|---|---|---|
+| D-26 | 4 déc. 2026 | Méthode de gestion de projet : Kanban avec jalons mensuels et limite de deux cartes en cours. Outils : tableau GitHub Projects, rétroplanning, `docs/rncp/suivi.md`. | Projet mené seule, périmètre qui a déjà changé (D-09) et mesures encore à faire : Scrum suppose une équipe et des itérations fixes, le cycle en V un périmètre figé. | Proposée |
+| D-27 | 4 déc. 2026 | Indicateurs de pilotage et seuils d'alerte (section 2.10). | Rendre les écarts de délai, de charge, de coût et de risque mesurables, avec un seuil qui déclenche un arbitrage. Les seuils de charge reprennent les niveaux d'aléas du budget `[À DÉCIDER]`. | Proposée |
+
 ## 2. Valeurs de référence
 
 Chaque valeur est définie ici une seule fois.
@@ -133,3 +142,14 @@ Dépense matérielle réelle (D-21), TTC, factures `[PREUVE À JOINDRE : facture
 - Matériel existant, non valorisé : micro USB de réemploi, PC de la candidate.
 - Coûts récurrents : API de secours : plafond de 5 € par mois appliqué par le logiciel, blocage à 4 € (section 2.2), sans garantie du fournisseur ; électricité du PC `[À MESURER]`.
 - Enveloppe du client : `[À DÉCIDER]`.
+
+### 2.10 Pilotage du projet
+
+Valeurs proposées (D-26, D-27), à confirmer.
+
+- Méthode : Kanban, limite de 2 cartes en cours, revue hebdomadaire, revue à chaque jalon.
+- Écart de jalon : orange au-delà de 1 semaine, rouge au-delà de 2 semaines.
+- Écart de charge d'un lot : orange au-delà de 10 %, rouge au-delà de 20 %.
+- Jours travaillés par semaine : orange sous 3 jours, rouge sous 3 jours deux semaines de suite.
+- Coût de l'API de secours : orange au blocage de 4 €, rouge au plafond de 5 € (section 2.2).
+- Deux indicateurs orange sur le même lot comptent comme un rouge.
