@@ -52,6 +52,12 @@ Les numéros D-13 à D-19 sont attribués dans ce fichier ; le journal de bord l
 |---|---|---|---|---|
 | D-20 | 17 nov. 2026 | Barème de criticité des risques : probabilité × impact, chacun de 1 à 4 (valeurs en section 2.8). Conservé le 30 nov. pour le nouveau scénario. | Décidé avec le questionnaire de validation du 17 nov., avec la relecture des risques à chaque fin de lot ; motif exact non consigné au journal `[À VÉRIFIER]`. | En vigueur |
 
+### 1.5 Décision du 4 décembre 2026 (analyse de la demande)
+
+| Id | Date | Décision | Motif | État |
+|---|---|---|---|---|
+| D-23 | 4 déc. 2026 | L'entretien simulé du 18 nov. 2026 (téléprésence) est archivé. Ses réponses servent d'hypothèses de départ, reconfirmées ou retirées après l'entretien simulé sur le compagnon. Les données techniques du logement restent valables. | Le scénario a changé (D-09, D-11) : les réponses de l'ancien entretien ne peuvent pas être présentées comme des besoins établis pour le compagnon. | Proposée [À CONFIRMER] |
+
 ## 2. Valeurs de référence
 
 Chaque valeur est définie ici une seule fois.
