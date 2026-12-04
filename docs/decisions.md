@@ -45,14 +45,14 @@ Les numéros D-13 à D-19 sont attribués dans ce fichier ; le journal de bord l
 |---|---|---|---|---|
 | D-20 | 17 nov. 2026 | Barème de criticité des risques : probabilité × impact, chacun de 1 à 4 (valeurs en section 2.8). Conservé le 30 nov. pour le nouveau scénario. | Décidé avec le questionnaire de validation du 17 nov., avec la relecture des risques à chaque fin de lot ; motif exact non consigné au journal `[À VÉRIFIER]`. | En vigueur |
 
-### 1.5 Décisions proposées le 4 décembre 2026
+### 1.5 Décisions du 4 décembre 2026
 
-À confirmer par la candidate : tant qu'une ligne est « Proposée », le livrable qui la cite la signale `[À CONFIRMER]`.
+D-25 reste à confirmer par la candidate : tant qu'une ligne est « Proposée », le livrable qui la cite la signale `[À CONFIRMER]`.
 
 | Id | Date | Décision | Motif | État |
 |---|---|---|---|---|
-| D-26 | 4 déc. 2026 | Référentiels de sécurité : OWASP Top 10:2025 pour l'application ; OWASP Top 10 pour les applications à modèle de langage, édition 2026. | Éditions les plus récentes publiées sur les sites de l'OWASP, lues le 4 déc. 2026. Le statut final de l'édition 2026 n'est pas indiqué sur sa page `[À CONFIRMER]` ; l'édition 2025 reste le repli. | Proposée |
-| D-27 | 4 déc. 2026 | Protection des données : les principes du RGPD sont appliqués dès la conception, même si l'exclusion des usages domestiques (article 2, paragraphe 2, point c) pouvait s'appliquer. | Des proches et des visiteurs sont entendus et filmés sans être utilisateurs ; PeeWee est conçu comme un produit livré à un client. Applicabilité exacte `[À VÉRIFIER]`. | Proposée |
+| D-24 | 4 déc. 2026 | Référentiels de sécurité : OWASP Top 10:2025 pour l'application ; OWASP Top 10 pour les applications à modèle de langage, édition 2026. | Éditions les plus récentes publiées sur les sites de l'OWASP, consultées le 4 déc. 2026. Le statut final de l'édition 2026 n'est pas indiqué sur sa page `[À VÉRIFIER]`. | En vigueur |
+| D-25 | 4 déc. 2026 | Protection des données : les principes du RGPD sont appliqués dès la conception, même si l'exclusion des usages domestiques (article 2, paragraphe 2, point c) pouvait s'appliquer. | Des proches et des visiteurs sont entendus et filmés sans être utilisateurs ; PeeWee est conçu comme un produit livré à un client. Applicabilité exacte `[À VÉRIFIER]`. | Proposée |
 
 ## 2. Valeurs de référence
 
