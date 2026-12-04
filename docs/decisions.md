@@ -51,8 +51,8 @@ Les numéros D-13 à D-19 sont attribués dans ce fichier ; le journal de bord l
 
 | Id | Date | Décision | Motif | État |
 |---|---|---|---|---|
-| D-21 | 4 déc. 2026 | Référentiels de sécurité : OWASP Top 10:2025 pour l'application et OWASP Top 10 pour les applications à modèle de langage, édition 2025. | Versions en vigueur lues sur les sites de l'OWASP le 4 déc. 2026. Une édition 2026 de la liste pour les modèles de langage est annoncée `[À VÉRIFIER]`. | Proposée |
-| D-22 | 4 déc. 2026 | Protection des données : les principes du RGPD sont appliqués dès la conception, même si l'exclusion des usages domestiques (article 2, paragraphe 2, point c) pouvait s'appliquer. | Des proches et des visiteurs sont entendus et filmés sans être utilisateurs ; PeeWee est conçu comme un produit livré à un client. Applicabilité exacte `[À VÉRIFIER]`. | Proposée |
+| D-26 | 4 déc. 2026 | Référentiels de sécurité : OWASP Top 10:2025 pour l'application ; OWASP Top 10 pour les applications à modèle de langage, édition 2026. | Éditions les plus récentes publiées sur les sites de l'OWASP, lues le 4 déc. 2026. Le statut final de l'édition 2026 n'est pas indiqué sur sa page `[À CONFIRMER]` ; l'édition 2025 reste le repli. | Proposée |
+| D-27 | 4 déc. 2026 | Protection des données : les principes du RGPD sont appliqués dès la conception, même si l'exclusion des usages domestiques (article 2, paragraphe 2, point c) pouvait s'appliquer. | Des proches et des visiteurs sont entendus et filmés sans être utilisateurs ; PeeWee est conçu comme un produit livré à un client. Applicabilité exacte `[À VÉRIFIER]`. | Proposée |
 
 ## 2. Valeurs de référence
 
