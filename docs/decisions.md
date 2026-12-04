@@ -29,6 +29,13 @@ Les numéros D-13 à D-19 sont attribués dans ce fichier ; le journal de bord l
 | D-18 | 2 déc. 2026 | Licence SunFounder du STEP et du `.glb` : vérifiée par la candidate ; aucun nouveau commit du STEP en attendant. | Le dépôt `picrawler-frontend` est public et la licence n'a pas été vérifiée `[À VÉRIFIER]`. | En vigueur |
 | D-19 | 2 déc. 2026 | Seuils d'alerte : valeurs provisoires du journal conservées, seuil batterie à fixer par mesure (voir section 2.6). | L'extinction du 30 nov. contredit le seuil provisoire de 7,2 V. | En vigueur, valeurs provisoires |
 
+### 1.2 bis Décisions du 4 décembre 2026
+
+| Id | Date | Décision | Motif | État |
+|---|---|---|---|---|
+| D-21 | 4 déc. 2026 | Dépense matérielle réelle confirmée : 241,38 € TTC (section 2.9). Le micro USB de réemploi et le PC de la candidate sont du matériel existant, non valorisé. Les factures sont à joindre. | Base du coût réellement dépensé du budget prévisionnel. | En vigueur |
+| D-22 | 4 déc. 2026 | Budget prévisionnel chiffré en deux variantes (Must seuls ; Must et Should). Le coût réellement dépensé et le coût valorisé (jours-homme × taux) sont distingués. Les coûts récurrents et les aléas sont présentés à part. L'enveloppe du client n'est pas fixée. | Permettre à la candidate de choisir l'enveloppe avec les écarts visibles. | Proposée `[À CONFIRMER]` ; enveloppe `[À DÉCIDER]` |
+
 ### 1.3 Décisions antérieures maintenues
 
 | Id | Date | Décision |
@@ -104,8 +111,25 @@ Aucune valeur simulée n'est affichée. Les doubles (robot, IA) restent dans les
 - Client fictif.
 - Taux journalier : 300 € (17 nov. 2026).
 - Journée de travail : 7 h par jour-homme.
+- Rythme de travail : 3 à 4 jours par semaine (questionnaire du 17 nov. 2026).
 
 ### 2.8 Barème de criticité des risques
 
 - Probabilité : 1 à 4. Impact : 1 à 4. Criticité = probabilité × impact.
 - Niveaux : 1 à 3, 4 à 8, 9 à 16.
+
+### 2.9 Dépense matérielle et coûts récurrents
+
+Dépense matérielle réelle (D-21), TTC, factures `[PREUVE À JOINDRE : factures]` :
+
+| Poste | Montant |
+|---|---|
+| Kit robot SunFounder PiCrawler | 129,99 € |
+| Raspberry Pi 4 | 79,99 € |
+| Kit de tournevis | 7,50 € |
+| Carte microSD 64 Go | 23,90 € |
+| **Total** | **241,38 €** |
+
+- Matériel existant, non valorisé : micro USB de réemploi, PC de la candidate.
+- Coûts récurrents : API de secours : plafond de 5 € par mois appliqué par le logiciel, blocage à 4 € (section 2.2), sans garantie du fournisseur ; électricité du PC `[À MESURER]`.
+- Enveloppe du client : `[À DÉCIDER]`.
