@@ -29,44 +29,27 @@ Les numéros D-13 à D-19 sont attribués dans ce fichier ; le journal de bord l
 | D-18 | 2 déc. 2026 | Licence SunFounder du STEP et du `.glb` : vérifiée par la candidate ; aucun nouveau commit du STEP en attendant. | Le dépôt `picrawler-frontend` est public et la licence n'a pas été vérifiée `[À VÉRIFIER]`. | En vigueur |
 | D-19 | 2 déc. 2026 | Seuils d'alerte : valeurs provisoires du journal conservées, seuil batterie à fixer par mesure (voir section 2.6). | L'extinction du 30 nov. contredit le seuil provisoire de 7,2 V. | En vigueur, valeurs provisoires |
 
-### 1.2 bis Décisions du 4 décembre 2026
+### 1.3 Décisions antérieures maintenues
+
+| Id | Date | Décision | Motif | État |
+|---|---|---|---|---|
+| D-02 | 5 nov. 2026 | La cliente est la commanditaire. | — | — |
+| D-04 | 5 nov. 2026 | La cliente n'est pas nommée à l'oral ni dans les supports. | — | — |
+| D-07 | 5 nov. 2026 | Gratuit par défaut ; API payante seulement à coût plafonné et justifié (assouplie le 30 nov.). | — | — |
+| D-B2-01 à D-B2-05 | nov. 2026 | Backend Python + FastAPI ; frontend React ; CI GitHub Actions ; RGAA 4.1.2 (7 nov.) ; dépôts `picrawler-backend` et `picrawler-frontend` publics (7 nov.). | — | — |
+| D-20 | 17 nov. 2026 | Barème de criticité des risques : probabilité × impact, chacun de 1 à 4 (valeurs en section 2.8). Conservé le 30 nov. pour le nouveau scénario. | Décidé avec le questionnaire de validation du 17 nov., avec la relecture des risques à chaque fin de lot ; motif exact non consigné au journal `[À VÉRIFIER]`. | En vigueur |
+| — | 30 nov. 2026 | Commandes clavier principales Z, Q, S, D. | — | — |
+
+### 1.4 Décisions du 4 décembre 2026
+
+Tant qu'une ligne est « Proposée », les livrables qui la citent la signalent `[À CONFIRMER]`. D-25 reste à confirmer par la candidate.
 
 | Id | Date | Décision | Motif | État |
 |---|---|---|---|---|
 | D-21 | 4 déc. 2026 | Dépense matérielle réelle confirmée : 241,38 € TTC (section 2.9). Le micro USB de réemploi et le PC de la candidate sont du matériel existant, non valorisé. Les factures sont à joindre. | Base du coût réellement dépensé du budget prévisionnel. | En vigueur |
 | D-22 | 4 déc. 2026 | Budget prévisionnel chiffré en deux variantes (Must seuls ; Must et Should). Le coût réellement dépensé et le coût valorisé (jours-homme × taux) sont distingués. Les coûts récurrents et les aléas sont présentés à part. L'enveloppe du client n'est pas fixée. | Permettre à la candidate de choisir l'enveloppe avec les écarts visibles. | Proposée `[À CONFIRMER]` ; enveloppe `[À DÉCIDER]` |
-
-### 1.3 Décisions antérieures maintenues
-
-| Id | Date | Décision |
-|---|---|---|
-| D-02 | 5 nov. 2026 | La cliente est la commanditaire. |
-| D-04 | 5 nov. 2026 | La cliente n'est pas nommée à l'oral ni dans les supports. |
-| D-07 | 5 nov. 2026 | Gratuit par défaut ; API payante seulement à coût plafonné et justifié (assouplie le 30 nov.). |
-| D-B2-01 à D-B2-05 | nov. 2026 | Backend Python + FastAPI ; frontend React ; CI GitHub Actions ; RGAA 4.1.2 (7 nov.) ; dépôts `picrawler-backend` et `picrawler-frontend` publics (7 nov.). |
-| — | 30 nov. 2026 | Commandes clavier principales Z, Q, S, D. |
-
-### 1.4 Décision du 17 novembre 2026
-
-| Id | Date | Décision | Motif | État |
-|---|---|---|---|---|
-| D-20 | 17 nov. 2026 | Barème de criticité des risques : probabilité × impact, chacun de 1 à 4 (valeurs en section 2.8). Conservé le 30 nov. pour le nouveau scénario. | Décidé avec le questionnaire de validation du 17 nov., avec la relecture des risques à chaque fin de lot ; motif exact non consigné au journal `[À VÉRIFIER]`. | En vigueur |
-
-### 1.5 Décisions du 4 décembre 2026
-
-D-25 reste à confirmer par la candidate : tant qu'une ligne est « Proposée », le livrable qui la cite la signale `[À CONFIRMER]`.
-
-| Id | Date | Décision | Motif | État |
-|---|---|---|---|---|
 | D-24 | 4 déc. 2026 | Référentiels de sécurité : OWASP Top 10:2025 pour l'application ; OWASP Top 10 pour les applications à modèle de langage, édition 2026. | Éditions les plus récentes publiées sur les sites de l'OWASP, consultées le 4 déc. 2026. Le statut final de l'édition 2026 n'est pas indiqué sur sa page `[À VÉRIFIER]`. | En vigueur |
 | D-25 | 4 déc. 2026 | Protection des données : les principes du RGPD sont appliqués dès la conception, même si l'exclusion des usages domestiques (article 2, paragraphe 2, point c) pouvait s'appliquer. | Des proches et des visiteurs sont entendus et filmés sans être utilisateurs ; PeeWee est conçu comme un produit livré à un client. Applicabilité exacte `[À VÉRIFIER]`. | Proposée |
-
-### 1.6 Décisions proposées le 4 décembre 2026 (pilotage)
-
-À confirmer par la candidate : tant qu'une ligne est « Proposée », les livrables qui la citent la signalent `[À CONFIRMER]`.
-
-| Id | Date | Décision | Motif | État |
-|---|---|---|---|---|
 | D-26 | 4 déc. 2026 | Méthode de gestion de projet : Kanban avec jalons mensuels et limite de deux cartes en cours. Outils : tableau GitHub Projects, rétroplanning, `docs/rncp/suivi.md`. | Projet mené seule, périmètre qui a déjà changé (D-09) et mesures encore à faire : Scrum suppose une équipe et des itérations fixes, le cycle en V un périmètre figé. | Proposée |
 | D-27 | 4 déc. 2026 | Indicateurs de pilotage et seuils d'alerte (section 2.10). | Rendre les écarts de délai, de charge, de coût et de risque mesurables, avec un seuil qui déclenche un arbitrage. Les seuils de charge reprennent les niveaux d'aléas du budget `[À DÉCIDER]`. | Proposée |
 
