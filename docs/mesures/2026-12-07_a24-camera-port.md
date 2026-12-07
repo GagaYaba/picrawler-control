@@ -42,6 +42,12 @@ Vérifier l'adresse d'écoute et l'accès sans authentification du flux MJPEG de
 | 22 | 10:54:05 | PC (Wi-Fi) | `curl -m 5 -r 0-0 http://192.168.1.200:9000/mjpg` | `HTTP 000`, code de sortie 28 | Accès direct bloqué après redémarrage. |
 | 23 | 10:54:05 | Pi | `ss -ltnp \| grep 9000` | `LISTEN 0 128 0.0.0.0:9000 0.0.0.0:* users:(("python3",pid=1891,fd=56))` | Écoute toujours sur `0.0.0.0` : protection assurée par le pare-feu seul. |
 | 24 | ~10:54 | PC | tunnel `ssh -f -N -L 9001:127.0.0.1:9000 pi@<pi>` puis `curl -m 5 http://127.0.0.1:9001/mjpg` | `HTTP 200` (code de sortie 28 : arrêt par délai pendant la diffusion) | Tunnel SSH fonctionnel après redémarrage. Tunnel refermé ensuite. |
+| 25 | 11:03:24 | Pi | `ss -ltnp \| grep 9000` (flux relancé pour le test du téléphone) | `LISTEN 0 128 0.0.0.0:9000 0.0.0.0:* users:(("python3",pid=1993,fd=56))` | Flux en écoute. |
+| 26 | ~11:08 | Téléphone (Wi-Fi, mode avion, données mobiles coupées) | navigateur : `http://192.168.1.200:9000/mjpg` | chargement sans fin, aucune image | Non concluant : à 11:08:51 le flux avait expiré (`port 9000 ferme`, contrôle Pi), donc test à refaire. |
+| 27 | ~11:10 | Téléphone | Réglages Wi-Fi : adresse IP | `192.168.1.168`, masque `255.255.255.0` | Téléphone dans le même sous-réseau que la Pi (`192.168.1.200`). |
+| 28 | 11:15:48 | Pi | `ss -ltnp \| grep 9000` (flux relancé) | `LISTEN 0 128 0.0.0.0:9000 0.0.0.0:* users:(("python3",pid=2141,fd=56))` | Flux en écoute pendant le test du téléphone (relevé après coup, à 11:15:48). |
+| 29 | ~11:15 | Téléphone | navigateur Safari et navigateur Google : `http://192.168.1.200:9000/mjpg` | « rien ne se passe » (déclaration de la candidate, pas de capture) | Accès refusé depuis un second appareil. |
+| 30 | ~11:15 | PC | navigation privée : `http://192.168.1.200:9000/mjpg` | « Ce site est inaccessible » (déclaration de la candidate) | Accès refusé depuis le PC en Wi-Fi. |
 
 ## Conclusion
 
@@ -50,7 +56,7 @@ Faits vérifiés :
 - `vilib` 0.3.20 ne permet pas de changer l'adresse d'écoute (ligne 176 de `vilib.py`).
 - Après la règle `firewall/peewee-camera.nft` (chargée à chaud, lignes 11 à 15) puis rendue persistante (lignes 16 à 20) : l'accès direct depuis le Wi-Fi est bloqué (délai dépassé, lignes 13 et 22) et l'accès par tunnel SSH reste possible (HTTP 200, lignes 15 et 24). La règle est active après redémarrage de la Pi.
 
-Limites : le flux écoute toujours sur `0.0.0.0` (le pare-feu est la seule protection). Le test après correction a été fait depuis le PC en Wi-Fi uniquement ; un test depuis un second appareil du réseau n'a pas été fait `[À RÉALISER]`. Batterie : non relevé (aucun mouvement). Le fichier de règle est versionné dans `picrawler-robot` (PR `[À RÉALISER]`).
+Limites : le flux écoute toujours sur `0.0.0.0` (le pare-feu est la seule protection). Le test depuis un second appareil (téléphone, lignes 25 à 29) repose sur la déclaration de la candidate (« rien ne se passe », sans capture de l'état final) et sur un relevé du flux à 11:15:48 ; le flux n'a pas été relevé à l'instant exact du chargement. Batterie : non relevé (aucun mouvement). Le fichier de règle est versionné dans `picrawler-robot` (PR `[À RÉALISER]`).
 
 ## Sorties brutes
 
