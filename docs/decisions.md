@@ -58,7 +58,7 @@ Tant qu'une ligne est « Proposée », les livrables qui la citent la signalent 
 
 | Id | Date | Décision | Motif | État |
 |---|---|---|---|---|
-| D-29 | 4 déc. 2026 | Définition de « bouger » : un déplacement est une commande `walk` ou `turn` ; une posture sur place n'en est pas un ; un déplacement n'a lieu que sur commande explicite d'un utilisateur authentifié. Cibles de réactivité et d'immobilité en section 2.11. | La cliente fictive exige que le robot ne bouge que sur sa demande et qu'il soit réactif (questionnaire du 4 déc. 2026, Q8 et commentaire libre) : sans définition ni cible, ces exigences ne se vérifient pas. | Proposée [À CONFIRMER] |
+| D-29 | 4 déc. 2026 | Définition de « bouger » : un déplacement est une commande `walk` ou `turn` ; une posture sur place n'en est pas un ; un déplacement n'a lieu que sur commande explicite d'un utilisateur authentifié. Cibles de réactivité et d'immobilité en section 2.11. | La cliente fictive exige que le robot ne bouge que sur sa demande et qu'il soit réactif (questionnaire du 4 déc. 2026, Q8 et commentaire libre) : sans définition ni cible, ces exigences ne se vérifient pas. | En vigueur (validée le 7 déc. 2026) ; les cibles de latence sont des objectifs à mesurer `[À MESURER]`, non des performances constatées |
 
 ## 2. Valeurs de référence
 
@@ -146,7 +146,7 @@ Valeurs proposées (D-26, D-27), à confirmer.
 
 ### 2.11 Cibles de réactivité et d'immobilité
 
-Valeurs proposées (D-29), à confirmer. Aucune n'est mesurée `[À MESURER]` et aucune ne repose sur une source externe.
+Objectifs de la décision D-29 (validée le 7 déc. 2026), à mesurer. Aucune valeur n'est mesurée `[À MESURER]` et aucune ne repose sur une source externe : ce sont des objectifs, non des performances constatées.
 
 - Latence de bout en bout (fin de la phrase prononcée, début de la réponse vocale), chemin local : 3 secondes au plus en médiane, 6 secondes au plus au pire cas, sur un jeu de phrases fixes.
 - Accusé de réception après le mot d'éveil (voyant ou posture) : 1 seconde au plus.
