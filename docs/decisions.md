@@ -103,7 +103,7 @@ Aucune valeur simulée n'est affichée. Les doubles (robot, IA) restent dans les
 
 - Batterie : 7,2 V, provisoire (journal de bord, 16 nov. 2026). Le robot s'est éteint le 30 nov. 2026 après des relevés de 7,40 V puis 7,48 V (mesure indicative) : une alerte à 7,2 V n'aurait rien prévenu. Seuil `[À MESURER]` par une mesure d'autonomie.
 - Température : 65 °C, provisoire (journal de bord, 16 nov. 2026).
-- Seuil de bridage thermique du Raspberry Pi 4 : `[À VÉRIFIER]` dans la documentation officielle.
+- Bridage thermique du Raspberry Pi 4 (vérifié le 7 déc. 2026 dans la documentation officielle) : limite douce à 80 °C (réduction progressive de la fréquence du processeur), limite forte à 85 °C (réduction brutale de la fréquence et de la tension, 30 à 50 % de performance en moins). Le seuil d'alerte de 65 °C reste donc en dessous du bridage. Source : Raspberry Pi Ltd, « Use-case-specific thermal performance of Raspberry Pi SBCs », livre blanc RP-010139-WP-1, 1er juin 2026, section « Thermal throttling » (https://pip-assets.raspberrypi.com/categories/685-app-notes-guides-whitepapers/documents/RP-010139-WP-1-Use-case-specific%20thermal%20performance%20of%20Raspberry%20Pi%20SBCs.pdf), consulté le 7 déc. 2026.
 
 ### 2.7 Cadre du projet
 
