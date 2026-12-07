@@ -55,6 +55,12 @@ Tant qu'une ligne est « Proposée », les livrables qui la citent la signalent 
 | D-27 | 4 déc. 2026 | Indicateurs de pilotage et seuils d'alerte (section 2.10). | Rendre les écarts de délai, de charge, de coût et de risque mesurables, avec un seuil qui déclenche un arbitrage. Les seuils de charge reprennent les niveaux d'aléas du budget `[À DÉCIDER]`. | Proposée |
 | D-28 | 4 déc. 2026 | Arbitrage de priorité (MoSCoW) après le questionnaire d'entretien simulé du 4 déc. 2026 : la vue caméra dans l'application (F-01, désactivée par défaut, voyant, accord explicite) et le jumeau 3D en temps réel (F-09) passent en Should ; la vision locale (F-21, détection de visage déclenchant la posture « curieux », sans flux ni conservation d'images) et l'aide au montage et à la réparation (F-22) sont en Must ; la mainteneuse est une partie prenante dont les besoins justifient les Must de supervision, d'arrêt et de mode dégradé. Effet chiffré proposé sur D-22 : charge de 96 j-h (Must seuls) et 120 j-h (Must et Should) ; engagement ferme sur les Must de 34 801,38 € ; enveloppe de 43 441,38 € TTC valorisé (aléas de 20 %). D-22 reste inchangée tant que D-28 n'est pas en vigueur. | Aligner le périmètre sur les réponses de la cliente fictive et sur les besoins de la maintenance. Tailles par fonction : estimations. | Proposée `[À CONFIRMER]` |
 
+### 1.5 Décision du 4 décembre 2026 (entretien simulé sur le compagnon)
+
+| Id | Date | Décision | Motif | État |
+|---|---|---|---|---|
+| D-29 | 4 déc. 2026 | Définition de « bouger » : un déplacement est une commande `walk` ou `turn` ; une posture sur place n'en est pas un ; un déplacement n'a lieu que sur commande explicite d'un utilisateur authentifié. Cibles de réactivité et d'immobilité en section 2.11. | La cliente fictive exige que le robot ne bouge que sur sa demande et qu'il soit réactif (questionnaire du 4 déc. 2026, Q8 et commentaire libre) : sans définition ni cible, ces exigences ne se vérifient pas. | En vigueur (validée le 7 déc. 2026) ; les cibles de latence sont des objectifs à mesurer `[À MESURER]`, non des performances constatées |
+
 ## 2. Valeurs de référence
 
 Chaque valeur est définie ici une seule fois.
@@ -138,3 +144,11 @@ Valeurs proposées (D-26, D-27), à confirmer.
 - Jours travaillés par semaine : orange sous 3 jours, rouge sous 3 jours deux semaines de suite.
 - Coût de l'API de secours : orange au blocage de 4 €, rouge au plafond de 5 € (section 2.2).
 - Deux indicateurs orange sur le même lot comptent comme un rouge.
+
+### 2.11 Cibles de réactivité et d'immobilité
+
+Objectifs de la décision D-29 (validée le 7 déc. 2026), à mesurer. Aucune valeur n'est mesurée `[À MESURER]` et aucune ne repose sur une source externe : ce sont des objectifs, non des performances constatées.
+
+- Latence de bout en bout (fin de la phrase prononcée, début de la réponse vocale), chemin local : 3 secondes au plus en médiane, 6 secondes au plus au pire cas, sur un jeu de phrases fixes.
+- Accusé de réception après le mot d'éveil (voyant ou posture) : 1 seconde au plus.
+- Immobilité pendant une posture sur place : déplacement du centre du robot de 2 cm au plus, relevé au sol.
