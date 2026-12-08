@@ -1,6 +1,6 @@
 # Décisions et valeurs de référence
 
-Dernière mise à jour : 4 décembre 2026. Ce fichier est la source des décisions datées et des valeurs chiffrées du projet. Les autres documents citent ces valeurs sans les redéfinir. En cas de différence, ce fichier l'emporte.
+Dernière mise à jour : 8 décembre 2026. Ce fichier est la source des décisions datées et des valeurs chiffrées du projet. Les autres documents citent ces valeurs sans les redéfinir. En cas de différence, ce fichier l'emporte.
 
 Marqueurs : `[À MESURER]`, `[À VÉRIFIER]`, `[À DÉCIDER]` signalent une valeur non établie. Aucune valeur n'est inventée.
 
@@ -60,6 +60,14 @@ Tant qu'une ligne est « Proposée », les livrables qui la citent la signalent 
 | Id | Date | Décision | Motif | État |
 |---|---|---|---|---|
 | D-29 | 4 déc. 2026 | Définition de « bouger » : un déplacement est une commande `walk` ou `turn` ; une posture sur place n'en est pas un ; un déplacement n'a lieu que sur commande explicite d'un utilisateur authentifié. Cibles de réactivité et d'immobilité en section 2.11. | La cliente fictive exige que le robot ne bouge que sur sa demande et qu'il soit réactif (questionnaire du 4 déc. 2026, Q8 et commentaire libre) : sans définition ni cible, ces exigences ne se vérifient pas. | En vigueur (validée le 7 déc. 2026) ; les cibles de latence sont des objectifs à mesurer `[À MESURER]`, non des performances constatées |
+
+### 1.6 Décision du 8 décembre 2026 (règles de l'API)
+
+Tant que la ligne est « Proposée », les documents qui la citent la signalent `[À CONFIRMER]`. Le contrat OpenAPI 3.1 est rédigé d'abord (revue du 10 déc. 2026) ; aucune route du code ne change avant lui.
+
+| Id | Date | Décision | Motif | État |
+|---|---|---|---|---|
+| D-30 | 8 déc. 2026 | L'API de PeeWee suit les règles du cours Web services : niveau 2 du modèle de Richardson, préfixe `/v1`, chemins en noms au pluriel et en anglais, erreurs en `application/problem+json` (RFC 9457). Routes cibles : `GET /v1/telemetry`, `PUT /v1/posture`, `POST /v1/movements`, `PUT /v1/emergency-stop`, `PUT /v1/heartbeat`. Les limites de `SafeRobot` (vitesse 20 à 70, 0,25 s, une commande à la fois, arrêt d'urgence immédiat, assis à la perte de liaison) et le chien de garde ne changent pas. L'historique des mouvements sert aussi de journal d'audit : une seule écriture, dans un fichier journal, sans secret. Ordre du travail : contrat OpenAPI, puis code du backend, puis client du frontend, puis documents. | Rendre l'API prévisible pour ses clients (application, essais) et évaluable par la revue du contrat du 10 déc. 2026 ; éviter un second mécanisme d'écriture pour l'audit. Les corps exacts, les codes non tranchés et le contenu de l'historique sont `[À DÉCIDER]` dans le contrat (`picrawler-backend`, `docs/web-services/openapi.yaml`). | Proposée |
 
 ## 2. Valeurs de référence
 
