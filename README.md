@@ -1,6 +1,6 @@
 # picrawler-control
 
-Dépôt racine de PeeWee, robot compagnon à domicile construit sur le SunFounder PiCrawler (Raspberry Pi 4). PeeWee écoute, répond, réagit aux personnes et exprime des émotions par ses postures. Une application permet de le surveiller, de le réparer et de le gérer.
+Dépôt racine de PiWee, robot compagnon à domicile construit sur le SunFounder PiCrawler (Raspberry Pi 4). PiWee écoute, répond, réagit aux personnes et exprime des émotions par ses postures. Une application permet de le surveiller, de le réparer et de le gérer.
 
 Ce dépôt regroupe les composants du projet en sous-modules Git et contient la documentation, les décisions et les livrables de certification.
 
