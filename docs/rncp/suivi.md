@@ -1,6 +1,6 @@
 # Suivi des compétences RNCP 39583
 
-Version du 7 décembre 2026. État relevé sur `main` de `picrawler-control` (dernier commit : mise à jour du README, PR 31) et sur les dépôts de code (interrogation de l'API GitHub le 7 décembre 2026). Les critères sont ceux des grilles officielles d'évaluation des blocs 1 à 4, qui font foi : 34 compétences, dont 15 éliminatoires (★).
+Version du 7 décembre 2026 (mise à jour de l'après-midi : anomalie A-24 corrigée). État relevé sur `main` de `picrawler-control` (dernier commit : mise à jour du README, PR 31) et sur les dépôts de code (interrogation de l'API GitHub le 7 décembre 2026). Les critères sont ceux des grilles officielles d'évaluation des blocs 1 à 4, qui font foi : 34 compétences, dont 15 éliminatoires (★).
 
 ## Lecture du tableau
 
@@ -22,7 +22,7 @@ Version du 7 décembre 2026. État relevé sur `main` de `picrawler-control` (de
 | Critères atteints | 31 sur 158 (total recompté : voir « Lecture du tableau ») |
 | Éliminatoires avec un livrable | 7 sur 15 : C1.1.1, C1.2.2, C1.4.1, C1.6, C2.2.3, C3.1, C3.2.1 (C1.2.2 : 5 critères sur 8, les autres moins de la moitié) |
 | Éliminatoires sans livrable | 8 sur 15 : C1.3.2, C2.2.1, C2.2.2, C2.3.1, C3.4.2, C4.1.2, C4.2.1, C4.3.2 |
-| Preuves concrètes déjà produites (code, CI, tag, issue) | Aucune pour les compétences éliminatoires du bloc 2 et du bloc 4 (voir « État des dépôts ») |
+| Preuves concrètes déjà produites (code, CI, tag, issue) | Une chaîne réelle : anomalie A-24 (issue, PR avec CI verte, fiche d'essai sur la Pi). Aucun tag ni CHANGELOG. Voir « Preuve concrète produite : anomalie A-24 » |
 
 ## État des dépôts (relevé du 7 décembre 2026)
 
@@ -31,10 +31,10 @@ Version du 7 décembre 2026. État relevé sur `main` de `picrawler-control` (de
 | picrawler-control | `main` | README, `CLAUDE.md`, `docs/`, sous-modules | sans objet | tag `archive-telepresence` seul | non | activée, avec blocage à l'envoi | aucune |
 | picrawler-backend | `main` | README et `.github` | code, tests (unitaires, contrat, API), CI | `archive-telepresence`, `archive-telepresence-main` ; aucune version | non | désactivée | aucune |
 | picrawler-frontend | `main` | README et `.github` | code, CI | `archive-telepresence`, `archive-telepresence-main` ; aucune version | non | désactivée | aucune |
-| picrawler-robot | `main` | README et `.github` | code, tests, outils, CI | `archive-telepresence` ; aucune version | non | désactivée | aucune |
+| picrawler-robot | `main` | README et `.github` | code, tests, outils, CI, règle de pare-feu `firewall/` | `archive-telepresence` ; aucune version | non | désactivée | 1 ouverte (n° 16, A-24) |
 | picrawler-ai | `main` | README | `CLAUDE.md` et README seulement (aucun code, aucune CI) | `archive-telepresence` ; aucune version | non | désactivée | aucune |
 
-Lecture : le code vit sur `develop`, `main` ne porte pas encore de livraison. Aucune version taguée au sens semver, aucun `CHANGELOG.md`, aucune issue, aucun tableau GitHub Projects : les compétences C2.2.4, C4.2.1, C4.2.2, C4.3.2 et C3.2.1 n'ont donc encore aucune preuve concrète.
+Lecture : le code vit sur `develop`, `main` ne porte pas encore de livraison. Le modèle d'issue « Anomalie » est fusionné sur `develop` des dépôts backend, frontend et robot. Aucune version taguée au sens semver, aucun `CHANGELOG.md`, aucun tableau GitHub Projects : les compétences C2.2.4, C4.3.2 et C3.2.1 n'ont donc encore aucune preuve concrète.
 
 ## Suivi par compétence
 
@@ -86,11 +86,28 @@ Lecture : le code vit sur `develop`, `main` ne porte pas encore de livraison. Au
 |---|---|---|---|---|---|---|---|
 | C4.1.1 |  | Processus de mise à jour des dépendances | à faire | 0 sur 3 | [À PRODUIRE] | `dependabot.yml` (présent sur le frontend, la racine et, d'après l'historique des PR, le backend et le robot) ; PR de mise à jour fusionnées ; sortie des audits `pip-audit` et `npm audit` | Processus non rédigé ; configuration pip à ajouter après vérification de chaque dépôt. |
 | C4.1.2 | ★ | Système de supervision | à faire | 0 sur 4 | [À PRODUIRE] | Sondes en code (PR et tests), captures de la console avec valeurs réelles, relevés sur le robot datés, seuils issus de mesures | Sondes partielles (pulsation, télémétrie). Seuil de batterie [À MESURER] ; bridage du Pi 4 [À VÉRIFIER]. Dépend de la candidate : relevés sur le robot. |
-| C4.2.1 | ★ | Processus de collecte des anomalies + une fiche de consignation réelle | à faire | 0 sur 3 | [À PRODUIRE] | Modèle d'issue dans `.github/ISSUE_TEMPLATE/` et une issue réelle (A-24 ou A-27) avec étapes de reproduction, analyse et préconisation | Aucune issue ni modèle dans les dépôts. Fiche d'incident A-27 déjà rédigée dans le registre des risques (§4.5), à convertir en issue. |
-| C4.2.2 |  | Traitement d'une anomalie | à faire | 0 sur 2 | [À PRODUIRE] | Chaîne complète sur un cas réel : issue, branche, PR, CI verte, entrée de journal des versions, tag | Cas à choisir : correctif d'A-24 (flux caméra sans authentification), ouvert [À RÉALISER] dans le registre. |
+| C4.2.1 | ★ | Processus de collecte des anomalies + une fiche de consignation réelle | à faire | 0 sur 3 | [À PRODUIRE] | Modèle d'issue dans `.github/ISSUE_TEMPLATE/` (fusionné) et une issue réelle avec étapes de reproduction, analyse et préconisation | Modèle fusionné (backend, frontend, robot) ; issue réelle : `picrawler-robot` n° 16 (A-24), ouverte, fiche d'essai versionnée. Processus de collecte non rédigé ; les modèles des dépôts backend et frontend n'ont pas encore servi. Fiche d'incident A-27 dans le registre des risques (§4.5). |
+| C4.2.2 |  | Traitement d'une anomalie | à faire | 0 sur 2 | [À PRODUIRE] | Chaîne complète sur un cas réel : issue, branche, PR, CI verte, entrée de journal des versions, tag | Cas retenu : A-24. Issue n° 16, branche `fix/a24-camera-firewall`, PR n° 17 fusionnée dans `develop` (CI verte). Restent l'entrée de journal des versions, le tag et la clôture de l'issue (par la candidate). |
 | C4.3.1 |  | Recommandations d'amélioration | à faire | 0 sur 3 | [À PRODUIRE] | Recommandations chiffrées à partir d'indicateurs relevés | Dépend des indicateurs mesurés et des retours de la cliente. |
 | C4.3.2 | ★ | Journal des versions | à faire | 0 sur 2 | [À PRODUIRE] | `CHANGELOG.md` par dépôt (format Keep a Changelog) et GitHub Releases, citant les correctifs | Aucun journal, aucune version. Tags et releases posés par la candidate. |
 | C4.3.3 |  | Problème résolu avec le support | à faire | 0 sur 3 | [À PRODUIRE] | Échange réel avec le support (question, réponse, date) ou résolution consignée du réseau d'un nouveau site | Matière : `docs/wifi-scoping.md`. Question au support SunFounder non posée ; faite par la candidate. |
+
+## Preuve concrète produite : anomalie A-24
+
+Anomalie du 30 nov. 2026 : le flux caméra `vilib` (port 9000) répond sans authentification depuis le Wi-Fi. Traitée par l'option « accès limité au local, tunnel SSH » (décision du 7 déc. 2026).
+
+| Élément | Preuve | Compétences | Statut |
+|---|---|---|---|
+| Fiche d'anomalie | `picrawler-robot`, issue n° 16, ouverte | C4.2.1 | Issue ouverte tant que la candidate ne la ferme pas. |
+| Correctif | `picrawler-robot`, PR n° 17 « restrict camera stream port 9000 to loopback », fusionnée dans `develop`, CI verte (`firewall/peewee-camera.nft`, `firewall/README.md`) | C4.2.2, C2.2.3 | Correctif fusionné. Pas de version taguée, pas de journal des versions. |
+| Fiche d'essai sur la Pi | `docs/mesures/2026-12-07_a24-camera-port.md` (30 lignes de journal, commandes, résultats bruts, sauvegarde et remède de chaque action) | C4.2.1, C2.2.3, C4.1.2 | Fait vérifié : avant la règle HTTP 200 depuis le Wi-Fi, après la règle délai dépassé, tunnel SSH en HTTP 200, règle active après redémarrage. |
+| Indicateur I-17 (accès au flux sans jeton) | Mesuré le 7 déc. 2026 : requête sans jeton depuis le Wi-Fi, réponse HTTP 000 (délai dépassé) après la règle, contre HTTP 200 avant. Fiche d'essai, lignes 7, 13 et 22 | C1.2.3, C4.1.2 | Contrôle passé à la date de l'essai. La sonde automatique reste [À RÉALISER]. |
+| Risque R-18 | Mesure « Existe » : règle de pare-feu persistante (`firewall/peewee-camera.nft`) | C1.2.3 | Le registre de `C1.2.3_risk-register.md` n'est pas encore mis à jour : à faire dans une PR du livrable. |
+
+Réserves :
+- Le flux écoute toujours sur `0.0.0.0` : `vilib` 0.3.20 ne permet pas de changer l'adresse (fiche d'essai, ligne 4). Le pare-feu est la seule protection ; une mise à jour de `vilib` ou un changement de configuration du pare-feu peut la lever.
+- Le test depuis un second appareil (téléphone, même sous-réseau) repose sur la déclaration de la candidate (« rien ne se passe »), sans capture, et le flux n'a pas été relevé à l'instant exact du chargement. Le test du PC en navigation privée est aussi déclaratif.
+- Le critère de supervision de C4.1.2 n'est pas atteint : il manque la sonde qui contrôle l'accès à chaque version.
 
 ## Autres pièces sur `main`
 
