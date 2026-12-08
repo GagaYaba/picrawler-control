@@ -1,6 +1,6 @@
 # picrawler-control
 
-Dépôt racine de PeeWee (robot compagnon, PiCrawler). Sous-modules : picrawler-backend, picrawler-frontend, picrawler-robot, picrawler-ai.
+Dépôt racine de PiWee (robot compagnon, PiCrawler). Sous-modules : picrawler-backend, picrawler-frontend, picrawler-robot, picrawler-ai.
 
 - Branche `main` seule dans ce dépôt. PR brouillon, jamais de push direct.
 - Livrables RNCP : `docs/rncp/<code>_<sujet>.md`. Suivi : `docs/rncp/suivi.md`. Mesures : `docs/mesures/AAAA-MM-JJ_<sujet>.md` + résultats bruts.
