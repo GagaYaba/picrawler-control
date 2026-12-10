@@ -28,7 +28,7 @@ start.bat
 
 Sans `start.bat` : copier `.env.template` vers `.env`, renseigner `API_TOKEN`, puis `docker compose up --build`.
 
-Le code des sous-modules est monté dans les conteneurs : une modification est prise en compte sans reconstruire. Le backend tourne sur le simulateur tant que l'adaptateur du robot réel n'existe pas. Le service d'IA n'est pas encore dans `docker-compose.yml`.
+Si un sous-module est vide (pointeur ancien), `start.bat` récupère sa branche `develop`. Le code des sous-modules est monté dans les conteneurs : une modification est prise en compte sans reconstruire. Le backend tourne sur le simulateur tant que l'adaptateur du robot réel n'existe pas. Le service d'IA n'est pas encore dans `docker-compose.yml`.
 
 ## Principes de conception
 
