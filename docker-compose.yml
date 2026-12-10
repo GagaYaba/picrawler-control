@@ -39,12 +39,6 @@ services:
     volumes:
       - ./picrawler-frontend:/app
       - frontend-node-modules:/app/node_modules
-    healthcheck:
-      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://localhost:5173/"]
-      interval: 5s
-      timeout: 3s
-      retries: 60
-      start_period: 20s
     depends_on:
       backend:
         condition: service_healthy
@@ -54,6 +48,7 @@ services:
       interval: 5s
       timeout: 3s
       retries: 120
+      start_period: 20s
 
 volumes:
   backend-data:
