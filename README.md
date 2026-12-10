@@ -14,6 +14,22 @@ Ce dépôt regroupe les composants du projet en sous-modules Git et contient la 
 | `picrawler-ai/` | Service d'IA du PC : reconnaissance vocale, modèle de langage, synthèse vocale |
 | `docs/` | Décisions, livrables de certification et notes |
 
+## Lancer l'application
+
+Prérequis : Docker Desktop démarré.
+
+```
+git clone https://github.com/GagaYaba/picrawler-control.git --recurse-submodules
+cd picrawler-control
+start.bat
+```
+
+`start.bat` crée le fichier `.env` avec un jeton d'API aléatoire s'il n'existe pas, construit et démarre le backend et le frontend, puis ouvre `http://localhost:5173`. Le jeton à saisir dans l'application est la valeur `API_TOKEN` du fichier `.env`. `stop.bat` arrête tout ; l'historique des mouvements est conservé.
+
+Sans `start.bat` : copier `.env.template` vers `.env`, renseigner `API_TOKEN`, puis `docker compose up --build`.
+
+Le code des sous-modules est monté dans les conteneurs : une modification est prise en compte sans reconstruire. Le backend tourne sur le simulateur tant que l'adaptateur du robot réel n'existe pas. Le service d'IA n'est pas encore dans `docker-compose.yml`.
+
 ## Principes de conception
 
 - L'IA renvoie un texte et une émotion tirée d'une liste fermée. Elle ne commande jamais les servomoteurs : l'émotion correspond à une posture d'une liste blanche, exécutée par la couche de sécurité du backend.

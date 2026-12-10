@@ -1,0 +1,48 @@
+# Starts the whole PiWee application on the PC with one command: docker compose up --build
+# Needs a .env file with API_TOKEN (start.bat creates it). Never commit .env.
+#
+# ROBOT_MODE=simulated: the real robot adapter does not exist yet, so the API runs on the
+# simulator. Local development only. Replace it when the real adapter is available.
+
+services:
+  backend:
+    build:
+      context: ./picrawler-backend
+      dockerfile: ../docker/backend.Dockerfile
+    environment:
+      ROBOT_MODE: simulated
+      API_TOKEN: "${API_TOKEN:?API_TOKEN is missing, run start.bat or copy .env.template to .env}"
+      MOVEMENT_LOG_PATH: /data/movements.jsonl
+      CORS_ORIGINS: http://localhost:5173
+      PYTHONPATH: /app/src
+    command: uvicorn --factory picrawler_backend.api:create_app --host 0.0.0.0 --port 8000 --reload --reload-dir /app/src
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./picrawler-backend/src:/app/src
+      - backend-data:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  frontend:
+    build:
+      context: ./picrawler-frontend
+      dockerfile: ../docker/frontend.Dockerfile
+    environment:
+      VITE_API_URL: http://localhost:8000
+    command: sh -c "npm ci && npm run dev -- --host 0.0.0.0"
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./picrawler-frontend:/app
+      - frontend-node-modules:/app/node_modules
+    depends_on:
+      backend:
+        condition: service_healthy
+
+volumes:
+  backend-data:
+  frontend-node-modules:
