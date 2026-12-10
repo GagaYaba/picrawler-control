@@ -26,9 +26,16 @@ if errorlevel 1 (
   exit /b 1
 )
 
+for /f "tokens=1,* delims==" %%a in ('findstr /b "API_TOKEN=" .env') do set "TOKEN=%%b"
+<nul set /p "=%TOKEN%" | clip
+
 echo.
 echo Application : http://localhost:5173
 echo API         : http://localhost:8000/health
-echo Token       : see API_TOKEN in the .env file
+echo.
+echo Token (copied to the clipboard, paste it in "Jeton de l'utilisatrice"):
+echo %TOKEN%
+echo.
 echo Stop        : stop.bat
 start http://localhost:5173
+pause

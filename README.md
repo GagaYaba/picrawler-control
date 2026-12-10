@@ -24,7 +24,7 @@ cd picrawler-control
 start.bat
 ```
 
-`start.bat` crée le fichier `.env` avec un jeton d'API aléatoire s'il n'existe pas, construit et démarre le backend et le frontend, puis ouvre `http://localhost:5173`. Le jeton à saisir dans l'application est la valeur `API_TOKEN` du fichier `.env`. `stop.bat` arrête tout ; l'historique des mouvements est conservé.
+`start.bat` crée le fichier `.env` avec un jeton d'API aléatoire s'il n'existe pas, construit et démarre le backend et le frontend, puis ouvre `http://localhost:5173`. Le jeton à saisir dans l'application est affiché dans la console et copié dans le presse-papiers ; il se trouve aussi dans `API_TOKEN`, dans le fichier `.env`. `stop.bat` arrête tout ; l'historique des mouvements est conservé.
 
 Sans `start.bat` : copier `.env.template` vers `.env`, renseigner `API_TOKEN`, puis `docker compose up --build`.
 
