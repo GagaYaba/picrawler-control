@@ -19,7 +19,8 @@ if not exist .env (
   echo Created .env with a new API token.
 )
 
-docker compose up --build -d
+echo Starting. The first start takes a few minutes (images, then npm packages).
+docker compose up --build -d --wait --wait-timeout 600
 if errorlevel 1 (
   echo Start-up failed. Read the error above. Is Docker Desktop running?
   pause

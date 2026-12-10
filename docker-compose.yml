@@ -39,9 +39,21 @@ services:
     volumes:
       - ./picrawler-frontend:/app
       - frontend-node-modules:/app/node_modules
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://localhost:5173/"]
+      interval: 5s
+      timeout: 3s
+      retries: 60
+      start_period: 20s
     depends_on:
       backend:
         condition: service_healthy
+    # Ready once the dev server answers: npm ci can take a few minutes on the first start.
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:5173"]
+      interval: 5s
+      timeout: 3s
+      retries: 120
 
 volumes:
   backend-data:
